@@ -1,0 +1,28 @@
+IMAGE                             ID             DISK USAGE   CONTENT SIZE   EXTRA
+db-manager:latest                 a1d27d5d968f        250MB           55MB        
+docker/welcome-to-docker:latest   c4d56c24da4f       22.9MB         6.35MB   U    
+my-custom-postgres:latest         ea35a9e382ce        678MB          163MB        
+postgres:14                       c0e9c0e9bac7        679MB          168MB   U    
+postgres:15                       868b5ee21902        684MB          169MB        
+products-api:latest               d4fad728ec12        335MB         79.8MB   U    
+python-db-client:latest           3a5f2d4e4588       1.67GB          420MB        
+
+DRIVER    VOLUME NAME
+local     0d672977536d8c4c9f4c79b1bc9ac19f57333a39a6c47ff9e7ddab836146cdf4
+local     01b8a8343e91385b50d9dc57504bb84ba87a867ad524fde6f95b8f560ada4f47
+local     7f86a38392c0ee197c774461ace77bec293a39b54f8f9ada25b08e6beec61f46
+local     86ee9423f6577f4c013ea0e2b12f0949f71af5cce01daf9448e465b860eb908d
+local     935d022fc8ec1ec0a4b65ea748c8868eab11e78640234daa18afe10a1121463b
+local     11574d946f69eaefad2579ae035381351c73093daef89493038d6cd933482cd8
+local     27777fc9f6d5dfe933325a31b1d14c9fcdfc56737b15e87b40506e45198c2d1f
+local     cd4a93ef19741be5c35e8ba0955f7cb59fe3264f02d595ef3ce14463b8bd9568
+local     f96fdac75562a5b783965db929a01005cb37d2fa6c749aba362ab90c85c534df
+local     fea7ab331b9c44e5296a39fb1c756fdaf2142b65e2a1a9d20c91c11866bc835f
+local     postgres-data
+
+NETWORK ID     NAME               DRIVER    SCOPE
+3a424fd10217   bridge             bridge    local
+4170e6b92f1d   db-network         bridge    local
+f9339ee084fe   host               host      local
+c2721a0ea292   none               null      local
+6eebd0a78a0c   products-network   bridge    local

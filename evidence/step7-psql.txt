@@ -1,0 +1,11 @@
+ id |     name      |       email       | age |         created_at         
+----+---------------+-------------------+-----+----------------------------
+  7 | Grace Hopper  | grace@example.com |  85 | 2026-12-08 20:28:39.990494
+  6 | Frank Miller  | frank@example.com |  45 | 2026-12-08 20:06:05.357432
+  2 | Bob Smith     | bob@example.com   |  34 | 2026-12-08 20:05:56.723669
+  4 | David Wilson  | david@example.com |  31 | 2026-12-08 20:05:56.723669
+  1 | Alice Johnson | alice@example.com |  30 | 2026-12-08 20:05:56.723669
+  5 | Eve Brown     | eve@example.com   |  26 | 2026-12-08 20:05:56.723669
+  3 | Carol Davis   | carol@example.com |  22 | 2026-12-08 20:05:56.723669
+(7 rows)
+

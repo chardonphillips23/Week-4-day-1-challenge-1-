@@ -1,0 +1,13 @@
+FROM python:3.11
+
+# Install PostgreSQL client library
+RUN pip install "psycopg[binary]"
+
+# Set working directory
+WORKDIR /app
+
+# Copy our script
+COPY db_manager.py .
+
+# Default command
+CMD ["python", "db_manager.py"]

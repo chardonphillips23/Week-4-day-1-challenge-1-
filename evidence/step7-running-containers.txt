@@ -1,0 +1,5 @@
+CONTAINER ID   IMAGE                             COMMAND                  CREATED         STATUS         PORTS                                         NAMES
+733c12146c9d   my-custom-postgres                "docker-entrypoint.s…"   3 minutes ago   Up 3 minutes   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp   postgres-db
+84b6f5677eca   products-api                      "python app.py"          18 hours ago    Up 18 hours    0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp   products-api
+b70ac07f0ddb   postgres:14                       "docker-entrypoint.s…"   18 hours ago    Up 18 hours    0.0.0.0:5433->5432/tcp, [::]:5433->5432/tcp   products-db
+205493925b12   docker/welcome-to-docker:latest   "/docker-entrypoint.…"   19 hours ago    Up 19 hours    0.0.0.0:8088->80/tcp, [::]:8088->80/tcp       welcome-to-docker

@@ -1,0 +1,126 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.python
+#1 transferring dockerfile: 263B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11
+#2 ...
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.11
+#2 DONE 4.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 1.53kB done
+#5 DONE 0.0s
+
+#6 [1/4] FROM docker.io/library/python:3.11@sha256:540a82a61964e04df689de5f0a278cf15e192b5689df41a252f76b46786c6867
+#6 resolve docker.io/library/python:3.11@sha256:540a82a61964e04df689de5f0a278cf15e192b5689df41a252f76b46786c6867 0.0s done
+#6 sha256:923de1e761ce59f2000076d2e6864879027df02bdbb80d938d0e75cbf25b2e82 0B / 248B 0.2s
+#6 sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 0B / 23.64MB 0.3s
+#6 sha256:9baad2fb26929088a52709121f4013c7431d8faf69d050b5c51b5514977bf96c 0B / 6.19MB 0.2s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 0B / 233.26MB 0.2s
+#6 sha256:923de1e761ce59f2000076d2e6864879027df02bdbb80d938d0e75cbf25b2e82 248B / 248B 0.3s done
+#6 sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 2.10MB / 23.64MB 2.4s
+#6 sha256:9baad2fb26929088a52709121f4013c7431d8faf69d050b5c51b5514977bf96c 1.05MB / 6.19MB 3.5s
+#6 sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 4.19MB / 23.64MB 5.0s
+#6 sha256:9baad2fb26929088a52709121f4013c7431d8faf69d050b5c51b5514977bf96c 2.10MB / 6.19MB 5.3s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 2.10MB / 233.26MB 5.4s
+#6 sha256:9baad2fb26929088a52709121f4013c7431d8faf69d050b5c51b5514977bf96c 3.15MB / 6.19MB 7.1s
+#6 sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 6.29MB / 23.64MB 8.1s
+#6 sha256:9baad2fb26929088a52709121f4013c7431d8faf69d050b5c51b5514977bf96c 4.19MB / 6.19MB 8.4s
+#6 sha256:9baad2fb26929088a52709121f4013c7431d8faf69d050b5c51b5514977bf96c 5.24MB / 6.19MB 9.8s
+#6 sha256:9baad2fb26929088a52709121f4013c7431d8faf69d050b5c51b5514977bf96c 6.19MB / 6.19MB 10.6s done
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 5.24MB / 233.26MB 10.5s
+#6 sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 8.39MB / 23.64MB 11.1s
+#6 sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 10.49MB / 23.64MB 12.9s
+#6 sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 12.58MB / 23.64MB 14.7s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 11.53MB / 233.26MB 15.6s
+#6 sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 14.68MB / 23.64MB 16.4s
+#6 sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 16.78MB / 23.64MB 18.3s
+#6 sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 18.87MB / 23.64MB 20.1s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 16.78MB / 233.26MB 20.7s
+#6 sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 20.97MB / 23.64MB 21.3s
+#6 sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 23.07MB / 23.64MB 23.0s
+#6 sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 23.64MB / 23.64MB 23.5s done
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 24.12MB / 233.26MB 25.8s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 33.55MB / 233.26MB 30.9s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 44.04MB / 233.26MB 36.0s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 54.53MB / 233.26MB 41.0s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 66.06MB / 233.26MB 46.1s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 76.55MB / 233.26MB 51.2s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 88.08MB / 233.26MB 56.3s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 100.66MB / 233.26MB 60.2s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 113.25MB / 233.26MB 63.9s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 125.83MB / 233.26MB 68.1s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 138.41MB / 233.26MB 72.0s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 150.99MB / 233.26MB 75.8s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 163.58MB / 233.26MB 79.7s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 176.16MB / 233.26MB 83.4s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 188.74MB / 233.26MB 88.4s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 201.33MB / 233.26MB 92.6s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 213.91MB / 233.26MB 96.6s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 226.49MB / 233.26MB 100.2s
+#6 sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 233.26MB / 233.26MB 102.4s done
+#6 extracting sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5
+#6 extracting sha256:e7606c624858b328a95f63f74fdc00350e090f5f25a765406da564abc3ac8be5 4.5s done
+#6 DONE 107.0s
+
+#6 [1/4] FROM docker.io/library/python:3.11@sha256:540a82a61964e04df689de5f0a278cf15e192b5689df41a252f76b46786c6867
+#6 extracting sha256:9baad2fb26929088a52709121f4013c7431d8faf69d050b5c51b5514977bf96c 0.1s done
+#6 DONE 107.1s
+
+#6 [1/4] FROM docker.io/library/python:3.11@sha256:540a82a61964e04df689de5f0a278cf15e192b5689df41a252f76b46786c6867
+#6 extracting sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951
+#6 extracting sha256:260674fa5af43961ac06f74b359e1564d738b8e17730e0eefaf466f9260dc951 0.6s done
+#6 DONE 107.7s
+
+#6 [1/4] FROM docker.io/library/python:3.11@sha256:540a82a61964e04df689de5f0a278cf15e192b5689df41a252f76b46786c6867
+#6 extracting sha256:923de1e761ce59f2000076d2e6864879027df02bdbb80d938d0e75cbf25b2e82 0.0s done
+#6 DONE 107.7s
+
+#7 [2/4] RUN pip install "psycopg[binary]"
+#7 2.159 Collecting psycopg[binary]
+#7 3.855   Downloading psycopg-3.3.10-py3-none-any.whl.metadata (4.3 kB)
+#7 4.135 Collecting typing-extensions>=4.6 (from psycopg[binary])
+#7 4.573   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#7 5.687 Collecting psycopg-binary==3.3.10 (from psycopg[binary])
+#7 6.157   Downloading psycopg_binary-3.3.10-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (2.7 kB)
+#7 6.675 Downloading psycopg_binary-3.3.10-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (4.2 MB)
+#7 33.43    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.2/4.2 MB 155.8 kB/s eta 0:00:00
+#7 33.90 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#7 34.03    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 515.0 kB/s eta 0:00:00
+#7 34.53 Downloading psycopg-3.3.10-py3-none-any.whl (228 kB)
+#7 35.47    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 228.3/228.3 kB 233.6 kB/s eta 0:00:00
+#7 35.58 Installing collected packages: typing-extensions, psycopg-binary, psycopg
+#7 35.83 Successfully installed psycopg-3.3.10 psycopg-binary-3.3.10 typing-extensions-4.16.0
+#7 35.83 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#7 37.71 
+#7 37.71 [notice] A new release of pip is available: 24.0 -> 26.3
+#7 37.71 [notice] To update, run: pip install --upgrade pip
+#7 DONE 38.1s
+
+#8 [3/4] WORKDIR /app
+#8 DONE 0.1s
+
+#9 [4/4] COPY db_manager.py .
+#9 DONE 0.0s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 1.1s done
+#10 exporting manifest sha256:875b44ac251f90355a639153bbd5e9b95e86a68247aa63bcf089863fe9eb489f done
+#10 exporting config sha256:05f96c2f9df2f42c319951b9d94d5607481f4e2661ff030d95cea34c001ce774 done
+#10 exporting attestation manifest sha256:5c78e2ff7156ea03ea6bedd799b4c644b8aa221c531b2fd9280bbafbed39cb01 done
+#10 exporting manifest list sha256:3a5f2d4e45889fdfb095e0ef0f7da1376045eed4f473768d0df148f221358de9 done
+#10 naming to docker.io/library/python-db-client:latest done
+#10 unpacking to docker.io/library/python-db-client:latest
+#10 unpacking to docker.io/library/python-db-client:latest 0.2s done
+#10 DONE 1.4s

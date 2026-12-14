@@ -1,0 +1,38 @@
+# Re-verification run, 2026-12-14
+$ docker start postgres-db
+postgres-db
+
+$ docker ps --filter name=postgres-db --format table {{.Names}}	{{.Image}}	{{.Status}}	{{.Networks}}
+NAMES         IMAGE                STATUS         NETWORKS
+postgres-db   my-custom-postgres   Up 4 seconds   db-network
+
+$ docker exec postgres-db psql -U postgres -d testdb -c SELECT id, name, email, age FROM users ORDER BY id;
+ id |     name      |       email       | age 
+----+---------------+-------------------+-----
+  1 | Alice Johnson | alice@example.com |  30
+  2 | Bob Smith     | bob@example.com   |  34
+  3 | Carol Davis   | carol@example.com |  22
+  4 | David Wilson  | david@example.com |  31
+  5 | Eve Brown     | eve@example.com   |  26
+  6 | Frank Miller  | frank@example.com |  45
+  7 | Grace Hopper  | grace@example.com |  85
+(7 rows)
+
+
+$ docker build -q -f Dockerfile.python -t python-db-client .
+sha256:c76abbc613718acb0790fb2c934da0909900189656816644fb30f709df654c81
+
+$ docker run --rm --network db-network python-db-client
+
+Current users:
+ID: 2, Name: Bob Smith, Email: bob@example.com, Age: 34
+ID: 3, Name: Carol Davis, Email: carol@example.com, Age: 22
+ID: 4, Name: David Wilson, Email: david@example.com, Age: 31
+ID: 5, Name: Eve Brown, Email: eve@example.com, Age: 26
+ID: 6, Name: Frank Miller, Email: frank@example.com, Age: 45
+ID: 7, Name: Grace Hopper, Email: grace@example.com, Age: 85
+ID: 1, Name: Alice Johnson, Email: alice@example.com, Age: 30
+
+$ docker volume inspect postgres-data --format {{.Name}} -> {{.Mountpoint}}
+postgres-data -> /var/lib/docker/volumes/postgres-data/_data
+

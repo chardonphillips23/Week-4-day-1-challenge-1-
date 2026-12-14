@@ -1,0 +1,9 @@
+ id |     name      |       email       | age |         created_at         
+----+---------------+-------------------+-----+----------------------------
+  1 | Alice Johnson | alice@example.com |  28 | 2026-12-08 19:59:08.990936
+  2 | Bob Smith     | bob@example.com   |  34 | 2026-12-08 19:59:08.990936
+  3 | Carol Davis   | carol@example.com |  22 | 2026-12-08 19:59:08.990936
+  4 | David Wilson  | david@example.com |  31 | 2026-12-08 19:59:08.990936
+  5 | Eve Brown     | eve@example.com   |  26 | 2026-12-08 19:59:08.990936
+(5 rows)
+

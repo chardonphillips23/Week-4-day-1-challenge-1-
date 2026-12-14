@@ -1,0 +1,10 @@
+Added user: Grace Hopper
+
+Current users:
+ID: 1, Name: Alice Johnson, Email: alice@example.com, Age: 28
+ID: 2, Name: Bob Smith, Email: bob@example.com, Age: 34
+ID: 3, Name: Carol Davis, Email: carol@example.com, Age: 22
+ID: 4, Name: David Wilson, Email: david@example.com, Age: 31
+ID: 5, Name: Eve Brown, Email: eve@example.com, Age: 26
+ID: 6, Name: Frank Miller, Email: frank@example.com, Age: 45
+ID: 7, Name: Grace Hopper, Email: grace@example.com, Age: 85
